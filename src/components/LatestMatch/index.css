@@ -1,0 +1,172 @@
+.match-container {
+  margin-top: 24px;
+}
+
+.match-heading {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 16px;
+  display: block;
+}
+
+.match-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #0f172a;
+  border-radius: 12px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .match-card {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+}
+
+.match-details-logo-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .match-details-logo-wrapper {
+    width: 65%;
+    padding-left: 32px;
+    padding-right: 0;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .match-details-logo-wrapper {
+    width: 60%;
+  }
+}
+
+.match-details-left {
+  width: 70%;
+}
+
+@media screen and (min-width: 768px) {
+  .match-details-left {
+    width: 48%;
+    align-self: flex-start;
+  }
+}
+
+.latest-match-team-name {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 28px;
+}
+
+@media screen and (min-width: 768px) {
+  .latest-match-team-name {
+    font-size: 36px;
+  }
+}
+
+.match-date {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 18px;
+}
+
+@media screen and (min-width: 768px) {
+  .match-date {
+    font-size: 24px;
+  }
+}
+
+.match-venue {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 12px;
+}
+
+@media screen and (min-width: 768px) {
+  .match-venue {
+    font-size: 16px;
+  }
+}
+
+.match-result {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 12px;
+}
+
+@media screen and (min-width: 768px) {
+  .match-result {
+    font-size: 16px;
+  }
+}
+
+.team-logo {
+  max-height: 60px;
+}
+
+@media screen and (min-width: 768px) {
+  .team-logo {
+    max-width: 200px;
+    max-height: 200px;
+  }
+}
+
+.divider {
+  border: 1px solid #475569;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .divider {
+    display: none;
+  }
+}
+
+.match-details-right {
+  width: 100%;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .match-details-right {
+    text-align: right;
+    width: 33%;
+    padding-left: 0;
+    padding-right: 32px;
+  }
+}
+
+.details-label {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 14px;
+}
+
+@media screen and (min-width: 768px) {
+  .details-label {
+    font-size: 18px;
+  }
+}
+
+.details-value {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 12px;
+}
+
+@media screen and (min-width: 768px) {
+  .details-value {
+    font-size: 14px;
+  }
+}

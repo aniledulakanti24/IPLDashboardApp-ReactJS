@@ -1,0 +1,27 @@
+/* Write your CSS here */
+.team-link {
+  text-decoration: none;
+  width: 40%;
+  min-width: 250px;
+}
+.team-container {
+  list-style-type: none;
+  border: 1px solid #ffffff;
+  border-radius: 16px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 120px;
+  background-color: #ffffff33;
+}
+.team-image {
+  width: 45px;
+  min-width: 40px;
+  margin-right: 15px;
+}
+.team-name {
+  font-size: 16px;
+  text-align: center;
+  font-weight: 500;
+}

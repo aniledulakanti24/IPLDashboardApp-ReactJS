@@ -1,0 +1,14 @@
+/* Write your CSS here */
+.not-found-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.not-found-text {
+  font-size: 45px;
+  font-family: 'Bree Serif';
+  font-weight: 500;
+}
